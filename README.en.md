@@ -7,11 +7,11 @@ Cloning and creating are different paths—the script handles them that way and 
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-musicaclone/guia/en/**
 
 ## 🎵 Song catalog
 
-All generated songs, with the style prompt, charted measurements, and player: **https://linnoff88-dev.github.io/arckhe-/guia/en/musicas.html**
+All generated songs, with the style prompt, charted measurements, and player: **https://linnoff88-dev.github.io/arckhe-musicaclone/guia/en/musicas.html**
 
 ## 🎬 How we create the clips
 
@@ -29,7 +29,7 @@ This CLI puts a gate at each of these points.
 ## Installation
 
 ```bash
-git clone https://github.com/linnoff88-dev/musicaclone.git && cd musicaclone
+git clone https://github.com/linnoff88-dev/arckhe-musicaclone.git && cd musicaclone
 sudo apt install jq ffmpeg && pipx install yt-dlp
 
 cat > .env <<'EOF'

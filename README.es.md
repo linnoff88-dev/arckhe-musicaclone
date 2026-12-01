@@ -7,11 +7,11 @@ Clonar y crear son procesos diferentes: el script los trata por separado y bloqu
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-musicaclone/guia/es/**
 
 ## 🎵 Catálogo de canciones
 
-Todas las canciones generadas, con el prompt de estilo, las mediciones en gráficos y el reproductor: **https://linnoff88-dev.github.io/arckhe-/guia/es/musicas.html**
+Todas las canciones generadas, con el prompt de estilo, las mediciones en gráficos y el reproductor: **https://linnoff88-dev.github.io/arckhe-musicaclone/guia/es/musicas.html**
 
 ## 🎬 Cómo creamos los clips
 
@@ -29,7 +29,7 @@ Esta CLI pone una barrera en cada uno de esos puntos.
 ## Instalación
 
 ```bash
-git clone https://github.com/linnoff88-dev/musicaclone.git && cd musicaclone
+git clone https://github.com/linnoff88-dev/arckhe-musicaclone.git && cd musicaclone
 sudo apt install jq ffmpeg && pipx install yt-dlp
 
 cat > .env <<'EOF'

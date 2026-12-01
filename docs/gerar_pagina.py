@@ -27,7 +27,7 @@ INFO = {
 }
 SEL = ["legado-pt", "se-paga-pt", "se-paga-en", "nao-se-desiste", "o-centro", "a-roda", "luz-de-volta"]
 BADGE = {"rascunho": ("#94a3b8", "rascunho"), "achatada": ("#f87171", "intensidade constante"),
-         "corrigida": ("#4ade80", "contraste corrigido"), "nova": ("#38bdf8", "nova")}
+         "corrigida": ("#4ade80", "contraste corrigido"), "nova": ("#697B93", "nova")}
 REG = ["grave", "medio-grave", "medio-agudo", "belt"]
 
 
@@ -41,7 +41,7 @@ def barras(reg):
     """SVG de barras da distribuicao de registro."""
     W, H, g = 300, 92, 10
     bw = (W - g * 3) / 4
-    cores = ["#475569", "#64748b", "#E2A23B", "#f59e0b"]
+    cores = ["#475569", "#64748b", "#6C67BD", "#f59e0b"]
     mx = max(reg + [1])
     s = [f'<svg viewBox="0 0 {W} {H+22}" class="chart" role="img" aria-label="distribuicao de registro">']
     for i, v in enumerate(reg):
@@ -120,7 +120,7 @@ def notas_hist(m):
     for i, v in enumerate(nt):
         h = max(1.5, (v / mx) * H)
         x = i * (bw + g)
-        cor = "#E2A23B" if NOTAS[i] == tom else "#475569"
+        cor = "#6C67BD" if NOTAS[i] == tom else "#475569"
         s.append(f'<rect x="{x:.1f}" y="{H-h:.1f}" width="{bw:.1f}" height="{h:.1f}" rx="2" fill="{cor}"><title>{NOTAS[i]}: {v}%</title></rect>')
         s.append(f'<text x="{x+bw/2:.1f}" y="{H+12}" class="hlab">{NOTAS[i]}</text>')
     s.append("</svg>")
@@ -148,7 +148,7 @@ def dialogo(m):
         w = max(1.2, (b - a) / span * W)
         y = 6 + (H - 18) * (1 - (mm - lo) / (hi - lo))
         troca = ant is not None and abs(mm - ant) > 5.0
-        cor = "#38bdf8" if troca else "#E2A23B"
+        cor = "#697B93" if troca else "#6C67BD"
         s.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="5" rx="2.5" fill="{cor}"><title>{a:.1f}s  {nota(mm)}</title></rect>')
         ant = mm
     s.append(f'<text x="2" y="{H-2}" class="hlab">vao mediano {m.get("vao_mediano",0)}s · na troca {m.get("vao_na_troca",0)}s · {m.get("trocas_voz",0)} trocas</text>')
@@ -182,7 +182,7 @@ def piano(chave):
         x = a / t1 * W
         w = max(1.4, (b - a) / t1 * W)
         y = 6 + (hi - m) * alt
-        s.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{max(2,alt-1):.1f}" rx="1.5" fill="#E2A23B"><title>{nota(m)}</title></rect>')
+        s.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{max(2,alt-1):.1f}" rx="1.5" fill="#6C67BD"><title>{nota(m)}</title></rect>')
     s.append(f'<text x="2" y="{H-2}" class="hlab">{nota(lo)} a {nota(hi)} · {len(ns)} notas</text>')
     s.append("</svg>")
     return "".join(s)
@@ -483,7 +483,7 @@ for k, m in REFS.items():
 W, H, pad = 640, 340, 46
 mxx = max(p[0] for p in pts) * 1.08
 mxy = max(p[1] for p in pts) * 1.12
-COR = {"g": "#E2A23B", "r": "#64748b", "h": "#38bdf8"}
+COR = {"g": "#6C67BD", "r": "#64748b", "h": "#697B93"}
 sc = [f'<svg viewBox="0 0 {W} {H}" class="scatter" role="img" aria-label="dinamica versus notas sustentadas">']
 for i in range(5):
     y = pad + (H - pad * 2) * i / 4
