@@ -258,10 +258,10 @@ def bloco_clipe(slug):
         <code>{html.escape(MOLDE_VID)}</code>
         <p class="sdesc" style="margin-top:.8em">As 22 descrições de cena e os 22 movimentos
         de câmera deste banco estêo em
-        <a href="https://github.com/linnoff88-dev/musicaclone/blob/main/docs/clipes/bancos/{banco[-2:]}-cenas.json">{banco[-2:]}-cenas.json</a> e
-        <a href="https://github.com/linnoff88-dev/musicaclone/blob/main/docs/clipes/bancos/{banco[-2:]}-movs.json">{banco[-2:]}-movs.json</a>.
+        <a href="https://github.com/linnoff88-dev/arckhe-musicaclone/blob/main/docs/clipes/bancos/{banco[-2:]}-cenas.json">{banco[-2:]}-cenas.json</a> e
+        <a href="https://github.com/linnoff88-dev/arckhe-musicaclone/blob/main/docs/clipes/bancos/{banco[-2:]}-movs.json">{banco[-2:]}-movs.json</a>.
         O passo a passo completo está em
-        <a href="https://github.com/linnoff88-dev/musicaclone/tree/main/docs/clipes">docs/clipes</a>.</p>
+        <a href="https://github.com/linnoff88-dev/arckhe-musicaclone/tree/main/docs/clipes">docs/clipes</a>.</p>
       </details>
     </div>'''
 
