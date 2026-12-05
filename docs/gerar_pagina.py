@@ -229,13 +229,13 @@ CLIPE = {
  "luz-de-volta": (None, "sem clipe",
    "Ainda sem clipe: a musica foi reprovada e sera refeita antes de virar video."),
 }
-LOOK_IMG = ("raw documentary photograph, live-action cARCKHÉ still, anamorphic 35mm, "
+LOOK_IMG = ("raw documentary photograph, live-action cinema still, anamorphic 35mm, "
             "natural skin texture and pores, film grain, practical light, "
             "shallow depth of field, muted teal and amber grade")
 NEG_IMG = ("cartoon, 3d render, cgi, pixar, anime, illustration, painting, plastic skin, "
            "doll face, oversaturated, text, watermark, extra fingers, deformed")
-MOLDE_VID = ("Smooth cARCKHÉtic transition between the keyframes: <movimento da cena>. "
-             "Natural motion, consistent characters and style, cARCKHÉtic camera.")
+MOLDE_VID = ("Smooth cinematic transition between the keyframes: <movimento da cena>. "
+             "Natural motion, consistent characters and style, cinematic camera.")
 
 
 def bloco_clipe(slug):

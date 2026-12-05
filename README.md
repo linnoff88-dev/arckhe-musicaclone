@@ -51,7 +51,7 @@ bash musica.sh spec minha-faixa                                    # o portão: 
 bash musica.sh clone minha-faixa --audio-weight 0.85               # gera (gasta crédito)
 
 # CRIAÇÃO — do zero
-bash musica.sh cria meu-tema --style "epic carckhetic pop, female belt vocals, war drums, 118bpm" \
+bash musica.sh cria meu-tema --style "epic cinematic pop, female belt vocals, war drums, 118bpm" \
                              --title "Se Paga" --voz f --letra letra.txt
 bash musica.sh regen meu-tema
 

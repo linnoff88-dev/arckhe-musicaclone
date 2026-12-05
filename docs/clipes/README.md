@@ -27,7 +27,7 @@ igual para todas as imagens do projeto:
 **Sufixo de acabamento (LOOK), o mesmo em todas:**
 
 ```
-raw documentary photograph, live-action cARCKHÉ still, anamorphic 35mm,
+raw documentary photograph, live-action cinema still, anamorphic 35mm,
 natural skin texture and pores, film grain, practical light,
 shallow depth of field, muted teal and amber grade
 ```
@@ -64,8 +64,8 @@ frase por cena — é o que diferencia um clipe do outro:
 O prompt enviado é sempre o mesmo molde, com essa frase no meio:
 
 ```
-Smooth cARCKHÉtic transition between the keyframes: <movimento>.
-Natural motion, consistent characters and style, cARCKHÉtic camera.
+Smooth cinematic transition between the keyframes: <movimento>.
+Natural motion, consistent characters and style, cinematic camera.
 ```
 
 Serial e resumível: pula clipe que já existe. A Agnes tem **cota diária** e
