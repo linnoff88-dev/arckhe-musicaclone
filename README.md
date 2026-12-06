@@ -1,4 +1,4 @@
-[![arckhe-musicaclone — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-musicaclone/)
+[![arckhe-musicaclone — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-musicaclone/guia/)
 
 # 🎵 musicaclone
 
